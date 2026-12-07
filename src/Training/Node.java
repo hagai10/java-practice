@@ -1,4 +1,4 @@
-package Trining;
+package Training;
 
 public class Node {
     protected  int key;

@@ -1,8 +1,8 @@
-package Trining;
+package Training;
 
 import java.util.Objects;
 
-public class challenge {
+public class CountdownSolver {
 
     public static void Countdown (int [] numbers, int result){
         String allCombinations = "";

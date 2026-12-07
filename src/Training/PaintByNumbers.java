@@ -1,4 +1,4 @@
-package Trining;
+package Training;
 
 import javax.imageio.ImageIO;
 import javax.swing.plaf.synth.ColorType;
@@ -11,7 +11,7 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
-public class IncubatorChallenge {
+public class PaintByNumbers {
     public static boolean paintByNumbers(Path origin, Path target, int colors) throws IOException {
         if(colors<2) return false;
         else{

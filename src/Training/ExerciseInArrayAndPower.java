@@ -1,4 +1,4 @@
-package Trining;
+package Training;
 
 import java.util.Arrays;
 

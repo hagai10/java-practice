@@ -1,6 +1,6 @@
 package Recursion;
 
-public class binaryTree {
+public class BinaryTree {
 
     public static int numOfNodes (Node node){
         if(node == null) return 0;

@@ -1,9 +1,9 @@
-package Trining;
+package Training;
 
 import java.util.Arrays;
 import java.util.Stack;
 
-public class PlaceILExercise {
+public class MatrixExercises {
     public static void updateMatrix (int [][] matrix, int k){
         if(k>= matrix.length) {
             for(int i=0; i< matrix.length; i++){

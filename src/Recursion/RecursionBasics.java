@@ -5,7 +5,7 @@ import java.lang.reflect.Array;
 import java.security.spec.RSAOtherPrimeInfo;
 import java.util.Arrays;
 
-public class firstRecursion {
+public class RecursionBasics {
     public static int fibonacci (int n){
         if(n<=0) return -1;
         if(n==1) return 1;
