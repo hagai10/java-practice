@@ -9,7 +9,7 @@ Code I wrote while practicing for interviews: LeetCode problems, recursion and s
 
 ## Recursion
 
-- `RecursionBasics` - fibonacci, power, palindrome, binary search, sum and count of digits, biggest divisor
+- `RecursionBasics` - Fibonacci, power, palindrome, binary search, sum and count of digits, biggest divisor
 - `BinaryTree` - count nodes and sum of values in a binary tree
 
 ## Training
@@ -18,9 +18,8 @@ Code I wrote while practicing for interviews: LeetCode problems, recursion and s
 - `StringsTraining` - balanced brackets, palindrome
 - `MatrixExercises` - fill a row and column in a matrix, check brackets in a matrix with a stack
 - `CountdownSolver` - finds which +, -, *, / combinations of the given numbers reach a target number
-- `PaintByNumbers` - started, not finished
 
 ## Puzzles
 
-- `MaxPathInMatrix` - biggest sum path in a matrix, moving up/down/left/right (recursion with memo)
+- `MaxPathInMatrix` - path with the biggest sum in a matrix, moving up/down/left/right (recursion with memo)
 - `CompareHands` - compares two hands of cards and decides which one wins
